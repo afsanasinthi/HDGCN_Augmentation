@@ -1,0 +1,46 @@
+# Data files (large)
+data/ntu/*.npz
+data/ntu120/*.npz
+data/NW-UCLA/*.pkl
+*.npy
+
+# Model weights and checkpoints
+work_dir/
+*.pt
+*.pth
+*.pkl
+!data/ntu/statistics/*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Egg info
+*.egg-info/
+*.egg
+

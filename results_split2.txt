@@ -1,0 +1,25 @@
+============================================================
+HD-GCN Ensemble Results - Split 2
+============================================================
+
+Timestamp: 2025-11-12 10:18:11
+Dataset: ntu/xsub
+Split Number: 2
+Data File: NTU60_CS_split2.npz
+
+Ensemble Configuration:
+  - CoM 1: Yes
+  - CoM 2: Yes
+  - CoM 21: Yes
+  - Total Models: 6
+
+Results:
+  - Total Test Samples: 41549
+  - Correct Predictions (Top-1): 34057
+  - Correct Predictions (Top-5): 40196
+
+Accuracy:
+  - Top-1 Accuracy: 81.9683%
+  - Top-5 Accuracy: 96.7436%
+
+============================================================
